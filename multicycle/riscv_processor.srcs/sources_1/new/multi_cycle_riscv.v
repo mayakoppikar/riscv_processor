@@ -13,7 +13,6 @@ wire n, z, c, v;
 reg [1:0] alu_op;
 wire [2:0] funct3    = ir[14:12];
 
-
 //state machine
 reg [3:0] state, nstate;
 wire [31:0] bus;
@@ -32,7 +31,6 @@ parameter [3:0]
         e_exec = 4'd10,
         f_exec = 4'd11;
     
-        
 //control signals
 //muxes
 reg choose_sr1;
