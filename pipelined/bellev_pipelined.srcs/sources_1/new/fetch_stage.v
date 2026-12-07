@@ -1,10 +1,10 @@
 `timescale 1ns / 1ps
 
-module fetch_stage(CLK, RST, take_branch, alu_in, DE_PC, DE_IR, DE_V);
+module fetch_stage(CLK, RST, take_branch, branch_target, DE_PC, DE_IR, DE_V);
     input CLK;
     input RST;
     input take_branch;
-    input [31:0] alu_in;
+    input [31:0] branch_target;
 
     output reg [31:0] DE_PC;
     output reg [31:0] DE_IR;
@@ -22,7 +22,7 @@ module fetch_stage(CLK, RST, take_branch, alu_in, DE_PC, DE_IR, DE_V);
             DE_IR <= 32'd0;
             DE_V  <= 1'b0;
         end else begin
-            PC <= take_branch ? alu_in : (PC + 32'd4);
+            PC <= take_branch ? branch_target : (PC + 32'd4);
             DE_PC <= PC;
             DE_IR <= inst_mem_out;
             DE_V  <= ~take_branch;

@@ -6,7 +6,7 @@ module bellev_pipelined(
     );
     
     //fetch 
-          
+       
     
     //decode
     
