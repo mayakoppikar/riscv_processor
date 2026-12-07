@@ -13,7 +13,7 @@ module fetch_stage(CLK, RST, take_branch, branch_target, DE_PC, DE_IR, DE_V);
     reg [31:0] PC;
     wire [31:0] inst_mem_out;
 
-    memory inst_mem (.clk(CLK), .cs(1'b1), .we(1'b0), .size_sel(2'b11), .mar_addr(PC), .din(32'd0), .dout(inst_mem_out));
+    memory inst_mem (.clk(CLK), .rst(RST), .cs(1'b1), .we(1'b0), .size_sel(2'b11), .mar_addr(PC), .din(32'd0), .dout(inst_mem_out));
 
     always @(posedge CLK) begin
         if (RST) begin
