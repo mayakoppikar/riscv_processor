@@ -36,7 +36,7 @@ WB_V, WB_VAL, WB_REG_WRITE, WB_DR, MEM_V, MEM_DR, MEM_REG_WRITE, MEM_ALU_VAL, ME
 
     //internals
     wire condition_met;
-    assign take_branch = condition_met & EX_V & (EX_OPCODE == 7'b1100011);
+    assign take_branch = EX_V & ((condition_met & (EX_OPCODE == 7'b1100011)) || ((EX_OPCODE == 7'b1101111) || (EX_OPCODE == 7'b1100111)));
     wire [1:0] sr1_forwarding_select, sr2_forwarding_select;
     wire [31:0] current_sr1, current_sr2, alu_in_a, alu_in_b;
 
@@ -74,8 +74,8 @@ WB_V, WB_VAL, WB_REG_WRITE, WB_DR, MEM_V, MEM_DR, MEM_REG_WRITE, MEM_ALU_VAL, ME
     assign alu_in_b = alu_b_use_imm ? EX_IMM : current_sr2;
 
     wire [31:0] alu_out;
-    assign branch_target = alu_out;
-
+    assign branch_target = (EX_OPCODE == 7'b1100111)? {alu_out[31:1], 1'b0} : alu_out; //clear bit 0 for jalr
+    
     alu alu_pipelined(
     .in_a(alu_in_a),
     .in_b(alu_in_b),
@@ -102,7 +102,12 @@ WB_V, WB_VAL, WB_REG_WRITE, WB_DR, MEM_V, MEM_DR, MEM_REG_WRITE, MEM_ALU_VAL, ME
             MEM_DR <= EX_DR;
             MEM_REG_WRITE <= EX_REG_WRITE;
             MEM_IS_LOAD <= (EX_OPCODE == 7'b0000011);
-            MEM_ALU_VAL <= alu_out;
+            
+            MEM_ALU_VAL <= ((EX_OPCODE == 7'b1101111) ||  // JAL
+                (EX_OPCODE == 7'b1100111))    // JALR
+               ? (EX_PC + 32'd4)
+               : alu_out;            
+               
             MEM_IS_STORE <= (EX_OPCODE == 7'b0100011);
             MEM_STORE_VAL <= current_sr2;
             MEM_FUNCT3 <= EX_FUNCT3;

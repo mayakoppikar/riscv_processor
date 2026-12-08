@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_bellev_jumps_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_bellev_jumps" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="108.901 ns"></ZoomEndTime>
+      <Cursor1Time time="67.100 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="191"></NameColumnWidth>
+      <ValueColumnWidth column_width="92"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="19" />
+   <wvobject fp_name="/tb_bellev_jumps/CLK" type="logic">
+      <obj_property name="ElementShortName">CLK</obj_property>
+      <obj_property name="ObjectShortName">CLK</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/RST" type="logic">
+      <obj_property name="ElementShortName">RST</obj_property>
+      <obj_property name="ObjectShortName">RST</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/dbg_pc" type="array">
+      <obj_property name="ElementShortName">dbg_pc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dbg_pc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/write_count" type="array">
+      <obj_property name="ElementShortName">write_count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">write_count[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/errors" type="array">
+      <obj_property name="ElementShortName">errors[31:0]</obj_property>
+      <obj_property name="ObjectShortName">errors[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/expected_rd" type="array">
+      <obj_property name="ElementShortName">expected_rd[4:0]</obj_property>
+      <obj_property name="ObjectShortName">expected_rd[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/expected_value" type="array">
+      <obj_property name="ElementShortName">expected_value[31:0]</obj_property>
+      <obj_property name="ObjectShortName">expected_value[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/dut/fetch/PC" type="array">
+      <obj_property name="ElementShortName">PC[31:0]</obj_property>
+      <obj_property name="ObjectShortName">PC[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/dut/decode/DE_V" type="logic">
+      <obj_property name="ElementShortName">DE_V</obj_property>
+      <obj_property name="ObjectShortName">DE_V</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/dut/decode/DE_PC" type="array">
+      <obj_property name="ElementShortName">DE_PC[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DE_PC[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/dut/decode/DE_IR" type="array">
+      <obj_property name="ElementShortName">DE_IR[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DE_IR[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/dut/execute/EX_V" type="logic">
+      <obj_property name="ElementShortName">EX_V</obj_property>
+      <obj_property name="ObjectShortName">EX_V</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/dut/execute/EX_PC" type="array">
+      <obj_property name="ElementShortName">EX_PC[31:0]</obj_property>
+      <obj_property name="ObjectShortName">EX_PC[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/dut/execute/EX_OPCODE" type="array">
+      <obj_property name="ElementShortName">EX_OPCODE[6:0]</obj_property>
+      <obj_property name="ObjectShortName">EX_OPCODE[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/dut/execute/take_branch" type="logic">
+      <obj_property name="ElementShortName">take_branch</obj_property>
+      <obj_property name="ObjectShortName">take_branch</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/dut/execute/branch_target" type="array">
+      <obj_property name="ElementShortName">branch_target[31:0]</obj_property>
+      <obj_property name="ObjectShortName">branch_target[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/dut/decode/wb_write" type="logic">
+      <obj_property name="ElementShortName">wb_write</obj_property>
+      <obj_property name="ObjectShortName">wb_write</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/dut/decode/WB_DR" type="array">
+      <obj_property name="ElementShortName">WB_DR[4:0]</obj_property>
+      <obj_property name="ObjectShortName">WB_DR[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/dut/decode/WB_VAL" type="array">
+      <obj_property name="ElementShortName">WB_VAL[31:0]</obj_property>
+      <obj_property name="ObjectShortName">WB_VAL[31:0]</obj_property>
+   </wvobject>
+</wave_config>
