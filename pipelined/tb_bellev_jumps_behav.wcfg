@@ -12,14 +12,14 @@
    </db_ref_list>
    <zoom_setting>
       <ZoomStartTime time="0.000 ns"></ZoomStartTime>
-      <ZoomEndTime time="108.901 ns"></ZoomEndTime>
-      <Cursor1Time time="67.100 ns"></Cursor1Time>
+      <ZoomEndTime time="209.956 ns"></ZoomEndTime>
+      <Cursor1Time time="67.556 ns"></Cursor1Time>
    </zoom_setting>
    <column_width_setting>
-      <NameColumnWidth column_width="191"></NameColumnWidth>
-      <ValueColumnWidth column_width="92"></ValueColumnWidth>
+      <NameColumnWidth column_width="190"></NameColumnWidth>
+      <ValueColumnWidth column_width="88"></ValueColumnWidth>
    </column_width_setting>
-   <WVObjectSize size="19" />
+   <WVObjectSize size="32" />
    <wvobject fp_name="/tb_bellev_jumps/CLK" type="logic">
       <obj_property name="ElementShortName">CLK</obj_property>
       <obj_property name="ObjectShortName">CLK</obj_property>
@@ -95,5 +95,57 @@
    <wvobject fp_name="/tb_bellev_jumps/dut/decode/WB_VAL" type="array">
       <obj_property name="ElementShortName">WB_VAL[31:0]</obj_property>
       <obj_property name="ObjectShortName">WB_VAL[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/dut/decode/rf_pipelined/REG" type="array">
+      <obj_property name="ElementShortName">REG[31:1][31:0]</obj_property>
+      <obj_property name="ObjectShortName">REG[31:1][31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/dut/execute/EX_SR1_VAL" type="array">
+      <obj_property name="ElementShortName">EX_SR1_VAL[31:0]</obj_property>
+      <obj_property name="ObjectShortName">EX_SR1_VAL[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/dut/execute/EX_SR2_VAL" type="array">
+      <obj_property name="ElementShortName">EX_SR2_VAL[31:0]</obj_property>
+      <obj_property name="ObjectShortName">EX_SR2_VAL[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/dut/execute/EX_SR1_NUM" type="array">
+      <obj_property name="ElementShortName">EX_SR1_NUM[4:0]</obj_property>
+      <obj_property name="ObjectShortName">EX_SR1_NUM[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/dut/execute/EX_SR2_NUM" type="array">
+      <obj_property name="ElementShortName">EX_SR2_NUM[4:0]</obj_property>
+      <obj_property name="ObjectShortName">EX_SR2_NUM[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/dut/execute/EX_DR" type="array">
+      <obj_property name="ElementShortName">EX_DR[4:0]</obj_property>
+      <obj_property name="ObjectShortName">EX_DR[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/dut/mem/MEM_ALU_VAL" type="array">
+      <obj_property name="ElementShortName">MEM_ALU_VAL[31:0]</obj_property>
+      <obj_property name="ObjectShortName">MEM_ALU_VAL[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/dut/mem/MEM_DR" type="array">
+      <obj_property name="ElementShortName">MEM_DR[4:0]</obj_property>
+      <obj_property name="ObjectShortName">MEM_DR[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/dut/mem/MEM_V" type="logic">
+      <obj_property name="ElementShortName">MEM_V</obj_property>
+      <obj_property name="ObjectShortName">MEM_V</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/dut/mem/MEM_REG_WRITE" type="logic">
+      <obj_property name="ElementShortName">MEM_REG_WRITE</obj_property>
+      <obj_property name="ObjectShortName">MEM_REG_WRITE</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/dut/mem/MEM_IS_LOAD" type="logic">
+      <obj_property name="ElementShortName">MEM_IS_LOAD</obj_property>
+      <obj_property name="ObjectShortName">MEM_IS_LOAD</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/dut/mem/MEM_IS_STORE" type="logic">
+      <obj_property name="ElementShortName">MEM_IS_STORE</obj_property>
+      <obj_property name="ObjectShortName">MEM_IS_STORE</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_bellev_jumps/dut/mem/MEM_STORE_VAL" type="array">
+      <obj_property name="ElementShortName">MEM_STORE_VAL[31:0]</obj_property>
+      <obj_property name="ObjectShortName">MEM_STORE_VAL[31:0]</obj_property>
    </wvobject>
 </wave_config>
