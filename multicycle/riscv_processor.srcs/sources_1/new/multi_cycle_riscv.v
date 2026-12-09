@@ -11,7 +11,7 @@ assign dbg_pc = pc;
 reg [31:0] pc, ir, old_pc, mar, mdr;
 wire n, z, c, v; 
 reg [1:0] alu_op;
-wire [2:0] funct3    = ir[14:12];
+wire [2:0] funct3 = ir[14:12];
 
 //state machine
 reg [3:0] state, nstate;
